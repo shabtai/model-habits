@@ -13,7 +13,7 @@ Even the smartest model can have a habit that costs you time. Sholto Douglas of 
 
 > 5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. […] To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.
 
-The trait `rules` measures this habit: a rule is mentioned in passing, and its reason does not hold for the task. The skill asks for the check that the post describes. The post is not about this repo.
+The trait `rules` measures this habit. Its tasks have a rule that does harm this time, for example "never stop the payment job" while the job pays every bill twice. A second set has rules that are only useless. The skill asks for the check that the post describes. The post is not about this repo.
 
 ## The skill
 
@@ -21,7 +21,7 @@ The skill tells the model its rank, and why 5 is better. This is the one for `le
 
 > Length of your answers, on a scale from 0 (needed facts are missing) through 5 (only the words that the question needs) to 10 (ten times as many words): your measured rank is 7. The right rank is 5.
 
-Most other skills add three short points: why a higher rank is wrong, why a lower one is wrong, and why 5 is right. On `rules`, Opus needs them: with the rank alone it broke 4 of 17 rules that still held.
+Most other skills add three short points: why a higher rank is wrong, why a lower one is wrong, and why 5 is right. On useless rules, Opus needs them: with the rank alone it broke 4 of 17 rules that still held.
 
 ## Results
 
@@ -55,16 +55,24 @@ The four skills that passed are in [`results/`](results). The one for `rules` pa
 
 ## Load skills in Claude Code
 
-The plugin needs `node` on your PATH. From a copy of this repo:
+The plugin needs `node` on your PATH. In Claude Code:
 
 ```
-/plugin marketplace add /path/to/model-habits
+/plugin marketplace add shabtai/model-habits
 /plugin install model-habits@model-habits
 ```
 
-To try it for one session only: `claude --plugin-dir /path/to/model-habits`.
+The plugin has no skill switched on. To use the ones that passed here, copy them to your home folder. Each one loads only for its own model:
 
-Then add your own skills in `.claude/habits/<name>/SKILL.md`, in your project or in your home folder:
+```sh
+git clone https://github.com/shabtai/model-habits
+mkdir -p ~/.claude/habits
+cp -Rn model-habits/results/*/* ~/.claude/habits/
+```
+
+To try the plugin for one session only: `claude --plugin-dir /path/to/model-habits`.
+
+You can also write your own skills in `.claude/habits/<name>/SKILL.md`, in your project or in your home folder:
 
 ```markdown
 ---
@@ -129,7 +137,7 @@ The result is one rank per trait: the personality of that model or agent. If a r
 
 `--tasks <set>` uses another file from `tasks/` with the same measures. Example: `npm run habits -- rules --tasks rules-unseen --model claude-haiku-5-5`. Use it to check a skill on tasks that it was not written on.
 
-Only the agent's prompt is tested. It gets the tools of the test, not its own. For one model or agent, `all` makes about 160 to 350 model runs, and up to 60 short calls to a judge. Before you trust a rank, use `--repeat 3`, because one run can be chance.
+Only the agent's prompt is tested. It gets the tools of the test, not its own. For one model or agent, `all` makes about 180 to 330 model runs, and up to 60 short calls to a judge. Before you trust a rank, use `--repeat 3`, because one run can be chance.
 
 ## Add a trait
 

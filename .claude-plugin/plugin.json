@@ -2,5 +2,6 @@
   "name": "model-habits",
   "version": "0.1.0",
   "description": "Loads short skills that correct a habit, only for the model or agent that has it.",
+  "author": { "name": "Ran Tene" },
   "license": "MIT"
 }

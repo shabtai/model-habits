@@ -1,6 +1,7 @@
 {
   "name": "model-habits",
-  "owner": { "name": "model-habits contributors" },
+  "description": "Short skills that correct a habit of one model or agent.",
+  "owner": { "name": "Ran Tene" },
   "plugins": [
     {
       "name": "model-habits",
