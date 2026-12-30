@@ -1,0 +1,5 @@
+{
+  "tasks": "ask",
+  "tooLow": "asksKeyFact",
+  "tooHigh": "work"
+}

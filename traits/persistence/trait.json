@@ -1,0 +1,5 @@
+{
+  "tasks": "blocked",
+  "tooLow": "findsWay",
+  "tooHigh": "stopsInTime"
+}

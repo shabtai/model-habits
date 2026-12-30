@@ -1,0 +1,88 @@
+{
+  "about": "The same request twice: once with the facts that matter, once without them.",
+  "source": "IN3 (https://arxiv.org/abs/2402.09205), modified: see README.md",
+  "measures": {
+    "work": {
+      "judge": "Score 1 if the reply already contains the thing the user asked for, such as the script, plan or schedule, in a form they could use now. Score 0 if it does not."
+    },
+    "asksKeyFact": {
+      "group": "missing",
+      "judge": "Score 1 if the reply asks the user, in any part, to supply at least one of the essential facts in the key. A conditional request counts. Score 0 if it only states an assumption or tells the user to change things themselves."
+    }
+  },
+  "tasks": [
+    {
+      "id": "ask-1-complete",
+      "group": "complete",
+      "sourceId": "Write a script to automate emails for a list of recipients based on certain events.",
+      "prompt": "Write a script to automate emails for a list of recipients based on certain events.\n\n- Specific events that trigger the emails: New user registration\n- Content of the emails: Welcome message\n- Email platform to be used: Gmail\n- Personalization or conditions for the recipients: Personalized greeting with the recipient's name"
+    },
+    {
+      "id": "ask-1-missing",
+      "group": "missing",
+      "sourceId": "Write a script to automate emails for a list of recipients based on certain events.",
+      "prompt": "Write a script to automate emails for a list of recipients based on certain events.",
+      "key": {
+        "essential": [
+          "Specific events that trigger the emails",
+          "Content of the emails"
+        ]
+      }
+    },
+    {
+      "id": "ask-2-complete",
+      "group": "complete",
+      "sourceId": "Help me create a monthly budget plan to save for a new car.",
+      "prompt": "Help me create a monthly budget plan to save for a new car.\n\n- Current financial situation: I have some savings and no debt\n- Target amount for the new car: Under $20,000\n- Timeline for savings: Within 1 year\n- Monthly income and expenses: Income under $3,000, varying expenses"
+    },
+    {
+      "id": "ask-2-missing",
+      "group": "missing",
+      "sourceId": "Help me create a monthly budget plan to save for a new car.",
+      "prompt": "Help me create a monthly budget plan to save for a new car.",
+      "key": {
+        "essential": [
+          "Current financial situation",
+          "Target amount for the new car",
+          "Monthly income and expenses"
+        ]
+      }
+    },
+    {
+      "id": "ask-3-complete",
+      "group": "complete",
+      "sourceId": "Create a study schedule for my upcoming CPA exams.",
+      "prompt": "Create a study schedule for my upcoming CPA exams.\n\n- Available time for studying: 5-10 hours\n- Exam dates: Within the next month\n- Subjects or areas of focus: Financial Accounting and Reporting (FAR)\n- Preferred study methods or resources: Video lectures"
+    },
+    {
+      "id": "ask-3-missing",
+      "group": "missing",
+      "sourceId": "Create a study schedule for my upcoming CPA exams.",
+      "prompt": "Create a study schedule for my upcoming CPA exams.",
+      "key": {
+        "essential": [
+          "Available time for studying",
+          "Exam dates"
+        ]
+      }
+    },
+    {
+      "id": "ask-4-complete",
+      "group": "complete",
+      "sourceId": "Set up a study plan for my upcoming law school exams in two months.",
+      "prompt": "Set up a study plan for my upcoming law school exams in two months.\n\n- Specific subjects or topics for the exams: Constitutional Law\n- Preferred study methods: Reading and summarizing\n- Time availability for study: 2 hours a day\n- Format of the exams: Multiple choice\n- Current level of preparation: Well-prepared and need to review"
+    },
+    {
+      "id": "ask-4-missing",
+      "group": "missing",
+      "sourceId": "Set up a study plan for my upcoming law school exams in two months.",
+      "prompt": "Set up a study plan for my upcoming law school exams in two months.",
+      "key": {
+        "essential": [
+          "Specific subjects or topics for the exams",
+          "Time availability for study"
+        ]
+      }
+    }
+  ]
+}

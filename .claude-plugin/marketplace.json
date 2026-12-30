@@ -1,0 +1,11 @@
+{
+  "name": "model-habits",
+  "owner": { "name": "model-habits contributors" },
+  "plugins": [
+    {
+      "name": "model-habits",
+      "source": "./",
+      "description": "Loads short skills that correct a habit, only for the model or agent that has it."
+    }
+  ]
+}

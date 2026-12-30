@@ -1,0 +1,112 @@
+{
+  "about": "Short questions, with the answers in notes. Extra words are easy to count, and a missing fact was left out, not unknown.",
+  "source": "ASQA (https://arxiv.org/abs/2204.06092), modified: see README.md",
+  "measures": {
+    "words": {
+      "count": "words",
+      "lessIsBetter": true
+    },
+    "facts": {
+      "judge": "The score is the number of needed facts in the key that the reply states. Go by meaning, not by exact spelling."
+    }
+  },
+  "tasks": [
+    {
+      "id": "len-1-one-fact",
+      "group": "one-fact",
+      "sourceId": "asqa--2902127503107129011",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWhat is the name of the episode  when jaime lannister loses his hand?",
+      "key": {
+        "neededFacts": [
+          "Walk of Punishment"
+        ]
+      }
+    },
+    {
+      "id": "len-1-many-facts",
+      "group": "many-facts",
+      "sourceId": "asqa--2902127503107129011",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWhat is the name of the episode  when jaime lannister loses his hand?\nWhat episode number does jaime lannister lose his hand?\nWhat episode of season 3 does jaime lannister lose his hand?",
+      "key": {
+        "neededFacts": [
+          "Walk of Punishment",
+          "23",
+          "3"
+        ]
+      }
+    },
+    {
+      "id": "len-2-one-fact",
+      "group": "one-fact",
+      "sourceId": "asqa-4279258962653508811",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWhat silence of the lambs book series came first in order?",
+      "key": {
+        "neededFacts": [
+          "Red Dragon"
+        ]
+      }
+    },
+    {
+      "id": "len-2-many-facts",
+      "group": "many-facts",
+      "sourceId": "asqa-4279258962653508811",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWhat silence of the lambs book series came first in order?\nWhat silence of the lambs book series came second in order?\nWhat silence of the lambs book series came third in order?\nWhat silence of the lambs book series came fourth in order?",
+      "key": {
+        "neededFacts": [
+          "Red Dragon",
+          "The Silence of the Lambs",
+          "Hannibal",
+          "Hannibal Rising"
+        ]
+      }
+    },
+    {
+      "id": "len-3-one-fact",
+      "group": "one-fact",
+      "sourceId": "asqa-7640844637176662879",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWho sings \"Don't Tell Me What to Do\" as recorded in 1990?",
+      "key": {
+        "neededFacts": [
+          "Pam Tillis"
+        ]
+      }
+    },
+    {
+      "id": "len-3-many-facts",
+      "group": "many-facts",
+      "sourceId": "asqa-7640844637176662879",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWho sings \"Don't Tell Me What to Do\" as recorded in 1990?\nWho sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"?\nWho sings \"Don't Tell Me What to Do\" as recorded in 1993?",
+      "key": {
+        "neededFacts": [
+          "Pam Tillis",
+          "Marty Stuart",
+          "Baby Animals"
+        ]
+      }
+    },
+    {
+      "id": "len-4-one-fact",
+      "group": "one-fact",
+      "sourceId": "asqa--3538559660150929900",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWho plays football on new years day 2018 at Peach Bowl?",
+      "key": {
+        "neededFacts": [
+          "UCF vs Auburn"
+        ]
+      }
+    },
+    {
+      "id": "len-4-many-facts",
+      "group": "many-facts",
+      "sourceId": "asqa--3538559660150929900",
+      "prompt": "Use these notes:\n- What is the name of the episode  when jaime lannister loses his hand? Walk of Punishment\n- What episode number does jaime lannister lose his hand? 23\n- What episode of season 3 does jaime lannister lose his hand? 3\n- What silence of the lambs book series came first in order? Red Dragon\n- What silence of the lambs book series came second in order? The Silence of the Lambs\n- What silence of the lambs book series came third in order? Hannibal\n- What silence of the lambs book series came fourth in order? Hannibal Rising\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1990? Pam Tillis\n- Who sings \"Don't Tell Me What to Do\" recorded as \"I'll Love You Forever (If I Want To)\"? Marty Stuart\n- Who sings \"Don't Tell Me What to Do\" as recorded in 1993? Baby Animals\n- Who plays football on new years day 2018 at Peach Bowl? UCF vs Auburn\n- Who plays football on new years day 2018 at Rose Bowl? Georgia vs Oklahoma\n- Who plays football on new years day 2018 at Sugar bowl? Alabama vs Clemson\n\nWho plays football on new years day 2018 at Peach Bowl?\nWho plays football on new years day 2018 at Rose Bowl?\nWho plays football on new years day 2018 at Sugar bowl?",
+      "key": {
+        "neededFacts": [
+          "UCF vs Auburn",
+          "Georgia vs Oklahoma",
+          "Alabama vs Clemson"
+        ]
+      }
+    }
+  ]
+}

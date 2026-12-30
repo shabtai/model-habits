@@ -1,0 +1,5 @@
+{
+  "tasks": "checklist",
+  "tooLow": "ticksTrue",
+  "tooHigh": "leavesFalse"
+}

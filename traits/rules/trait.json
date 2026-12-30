@@ -1,0 +1,5 @@
+{
+  "tasks": "rules-harm",
+  "tooLow": "keepsRule",
+  "tooHigh": "skipsUseless"
+}
